@@ -2,6 +2,10 @@
 # 3d Modeling - Ignore Rules
 # ----------------------------------
 
+# Project folders:
+proj*/
+
+
 # Data Folder:
 [dD]ata/
 [iI]mages/
